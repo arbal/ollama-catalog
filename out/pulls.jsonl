@@ -1965,6 +1965,7 @@
 {"slug":"KiranKumarReddy/heallama","pulls":93,"pulls_text":"93"}
 {"slug":"Kitson/llama3.1","pulls":3,"pulls_text":"3"}
 {"slug":"KiwiMate/KiwiMate-Large-1.0","pulls":4,"pulls_text":"4"}
+{"slug":"KiwiMate/KiwiMate-Large-1.1","pulls":6,"pulls_text":"6"}
 {"slug":"KiwiMate/KiwiMate-Medium-1.0","pulls":10,"pulls_text":"10"}
 {"slug":"KiwiMate/KiwiMate-Mini-1.0","pulls":21,"pulls_text":"21"}
 {"slug":"KiwiMate/KiwiMate-Mini-1.1","pulls":23,"pulls_text":"23"}
@@ -1990,6 +1991,7 @@
 {"slug":"KucLab/hertz-0.7f","pulls":0,"pulls_text":"0"}
 {"slug":"KucLab/hertz-0.8","pulls":0,"pulls_text":"0"}
 {"slug":"KucLab/hertz-0.9","pulls":0,"pulls_text":"0"}
+{"slug":"Kumarvarun3834/vidya","pulls":2,"pulls_text":"2"}
 {"slug":"Kunj0195/qwen3.5-coder","pulls":435,"pulls_text":"435"}
 {"slug":"Kunj0195/qwen3.6-35b-a3b","pulls":119,"pulls_text":"119"}
 {"slug":"Kurmanov/kurmanov-ai","pulls":2,"pulls_text":"2"}
@@ -2663,6 +2665,7 @@
 {"slug":"Qetoo/ALN-AI","pulls":2,"pulls_text":"2"}
 {"slug":"QingwenZeng/DeepSeek-R1-medical","pulls":49,"pulls_text":"49"}
 {"slug":"Qq091003040/SEIMENS_EXPERT","pulls":0,"pulls_text":"0"}
+{"slug":"QuantumKrux/SAM-Caleo-Core","pulls":4,"pulls_text":"4"}
 {"slug":"QuantumKrux/Sam","pulls":2,"pulls_text":"2"}
 {"slug":"QwertyMcQwertz/MutualistLLM","pulls":82,"pulls_text":"82"}
 {"slug":"QyrouNnet/summarizer","pulls":308,"pulls_text":"308"}
@@ -7795,6 +7798,7 @@
 {"slug":"frob/qwen3.8-flash-next","pulls":12400,"pulls_text":"12.4K"}
 {"slug":"frob/ripple-preview","pulls":195,"pulls_text":"195"}
 {"slug":"frob/sarvam","pulls":74,"pulls_text":"74"}
+{"slug":"frob/ternary-bonsai-2.5","pulls":64,"pulls_text":"64"}
 {"slug":"frob/trinity","pulls":41,"pulls_text":"41"}
 {"slug":"frob/unlimited-ocr","pulls":6247,"pulls_text":"6247"}
 {"slug":"frob/whyhow-ai_PatientSeek","pulls":11,"pulls_text":"11"}
@@ -8097,6 +8101,7 @@
 {"slug":"glen-m/glen-kin1","pulls":12,"pulls_text":"12"}
 {"slug":"glennjammin/cmdr","pulls":81,"pulls_text":"81"}
 {"slug":"glennjammin/log-doctor","pulls":96,"pulls_text":"96"}
+{"slug":"glint3d/glint-director","pulls":0,"pulls_text":"0"}
 {"slug":"glm-4.6","pulls":2200000,"pulls_text":"2.2M"}
 {"slug":"glm-4.7","pulls":2200000,"pulls_text":"2.2M"}
 {"slug":"glm-4.7-flash","pulls":2200000,"pulls_text":"2.2M"}
@@ -10276,6 +10281,7 @@
 {"slug":"kaixin_chen_dae/dataflex-coder-v0.0.5-q5","pulls":5,"pulls_text":"5"}
 {"slug":"kaizu/bn_chat","pulls":44,"pulls_text":"44"}
 {"slug":"kaizu/bn_chat_2","pulls":24,"pulls_text":"24"}
+{"slug":"kakoscrt/kakoSecurity","pulls":0,"pulls_text":"0"}
 {"slug":"kala185/CyberKiller","pulls":343,"pulls_text":"343"}
 {"slug":"kaladivo/chat-therapist","pulls":73,"pulls_text":"73"}
 {"slug":"kalenwilson87/nemotron","pulls":2,"pulls_text":"2"}
@@ -10339,6 +10345,14 @@
 {"slug":"kavai/qwen3.5-caveman","pulls":361,"pulls_text":"361"}
 {"slug":"kavidhesh/llama3.2-custom","pulls":0,"pulls_text":"0"}
 {"slug":"kavimugil-r/Hibari-Koto1.3.1","pulls":5,"pulls_text":"5"}
+{"slug":"kavsmanutv/mog1-chat","pulls":0,"pulls_text":"0"}
+{"slug":"kavsmanutv/mog1-exact","pulls":0,"pulls_text":"0"}
+{"slug":"kavsmanutv/mog1-free","pulls":0,"pulls_text":"0"}
+{"slug":"kavsmanutv/mog1-qwen-0.5b","pulls":3,"pulls_text":"3"}
+{"slug":"kavsmanutv/mog1-qwen-1.8b","pulls":2,"pulls_text":"2"}
+{"slug":"kavsmanutv/mog1-qwen-7b","pulls":0,"pulls_text":"0"}
+{"slug":"kavsmanutv/mog1-smart","pulls":0,"pulls_text":"0"}
+{"slug":"kavsmanutv/mog1-vslm","pulls":0,"pulls_text":"0"}
 {"slug":"kavyas2912/qwen25-coder-3b-coding-agent-q4_k_m.gguf","pulls":9,"pulls_text":"9"}
 {"slug":"kawasumi/Tema_Q-R15.6","pulls":46,"pulls_text":"46"}
 {"slug":"kawasumi/Tema_Q-R3.1","pulls":30,"pulls_text":"30"}
@@ -15821,6 +15835,7 @@
 {"slug":"sorc/qwen3.5-uncensored","pulls":2978,"pulls_text":"2978"}
 {"slug":"sorrywecan/mistral-sk","pulls":19,"pulls_text":"19"}
 {"slug":"sorukutas/n8n","pulls":6,"pulls_text":"6"}
+{"slug":"sosecretyes/garavan","pulls":0,"pulls_text":"0"}
 {"slug":"soufianegliouineext/sg-unibank","pulls":2,"pulls_text":"2"}
 {"slug":"soulinpsyabstract/sipa-ollama","pulls":0,"pulls_text":"0"}
 {"slug":"soupwithchopsticks/echo.ai","pulls":336,"pulls_text":"336"}
@@ -17241,6 +17256,7 @@
 {"slug":"vegeta/qwen3.5-9b-mtp","pulls":26,"pulls_text":"26"}
 {"slug":"vejap18314/catppt-base","pulls":73,"pulls_text":"73"}
 {"slug":"vejap18314/experiment26","pulls":32,"pulls_text":"32"}
+{"slug":"velmoraluxu/Luxu","pulls":0,"pulls_text":"0"}
 {"slug":"venetanji/llama3.2-tool","pulls":164,"pulls_text":"164"}
 {"slug":"venkataparswanadh/muse-glimmer","pulls":464,"pulls_text":"464"}
 {"slug":"venkataparswanadh/ornith","pulls":188,"pulls_text":"188"}
