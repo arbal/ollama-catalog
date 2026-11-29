@@ -930,6 +930,7 @@
 {"slug":"AteNum_Technique/Gepetto","pulls":25,"pulls_text":"25"}
 {"slug":"Ath2910/Event_Buddy","pulls":8,"pulls_text":"8"}
 {"slug":"Athena-/A.01","pulls":2,"pulls_text":"2"}
+{"slug":"AthenaIT/athena-qgen","pulls":2,"pulls_text":"2"}
 {"slug":"Athesus/Athesus-VL","pulls":42,"pulls_text":"42"}
 {"slug":"Atul_Kushwaha/resume-parser","pulls":154,"pulls_text":"154"}
 {"slug":"AuditAid/PaddleOCR-VL-1.6-0.9B","pulls":3716,"pulls_text":"3716"}
@@ -9043,6 +9044,8 @@
 {"slug":"iamgulmd/deepSearchByGul","pulls":5,"pulls_text":"5"}
 {"slug":"iamhere/qwen2.5-coder-3b-instruct-abliterated","pulls":635,"pulls_text":"635"}
 {"slug":"iamherebefore/anything-1","pulls":176,"pulls_text":"176"}
+{"slug":"iamherebefore/anything-1.5","pulls":21,"pulls_text":"21"}
+{"slug":"iamherebefore/anything-2","pulls":10,"pulls_text":"10"}
 {"slug":"iamherebefore/qwen2.5-coder-3b-instruct-abliterated","pulls":382,"pulls_text":"382"}
 {"slug":"iamoat/tossakan","pulls":0,"pulls_text":"0"}
 {"slug":"iamonthemission/LMIM.Genesys-e_w-soul-2b","pulls":0,"pulls_text":"0"}
@@ -12871,6 +12874,7 @@
 {"slug":"necdetuygur/neu2","pulls":19,"pulls_text":"19"}
 {"slug":"necdetuygur/neu3","pulls":45,"pulls_text":"45"}
 {"slug":"necdetuygur/neu4","pulls":8,"pulls_text":"8"}
+{"slug":"necipulusoy/devops-assistant","pulls":2,"pulls_text":"2"}
 {"slug":"neelcontractor/qwen-weight-space","pulls":63,"pulls_text":"63"}
 {"slug":"neeoggl/glm-5.2","pulls":75,"pulls_text":"75"}
 {"slug":"neerajcsai/youtube","pulls":4,"pulls_text":"4"}
@@ -15782,6 +15786,7 @@
 {"slug":"soca_ai/gen-v1-9b","pulls":20,"pulls_text":"20"}
 {"slug":"soca_ai/gen-v1.1-9b","pulls":29,"pulls_text":"29"}
 {"slug":"socialnetwooky/hermes3-llama3.1-abliterated","pulls":550,"pulls_text":"550"}
+{"slug":"socialnetwooky/inkling-2-abliterated_orca","pulls":7,"pulls_text":"7"}
 {"slug":"socialnetwooky/llama3.2-abliterated","pulls":5413,"pulls_text":"5413"}
 {"slug":"socialnetwooky/llava-phi3","pulls":31,"pulls_text":"31"}
 {"slug":"socialnetwooky/opencrystal","pulls":869,"pulls_text":"869"}
@@ -15936,6 +15941,7 @@
 {"slug":"sparksammy/samantha-combo-X","pulls":34,"pulls_text":"34"}
 {"slug":"sparksammy/samantha-combo-coder","pulls":6,"pulls_text":"6"}
 {"slug":"sparksammy/samantha-combo-coder-2","pulls":11,"pulls_text":"11"}
+{"slug":"sparksammy/samantha-combo-coder-3","pulls":3,"pulls_text":"3"}
 {"slug":"sparksammy/samantha-dsr1-v2","pulls":13,"pulls_text":"13"}
 {"slug":"sparksammy/samantha-eggplant","pulls":118,"pulls_text":"118"}
 {"slug":"sparksammy/samantha-ministral3","pulls":90,"pulls_text":"90"}
@@ -16651,6 +16657,7 @@
 {"slug":"tiervirov/m-bot","pulls":0,"pulls_text":"0"}
 {"slug":"tifagood/baa1","pulls":8,"pulls_text":"8"}
 {"slug":"tija/llama3.3","pulls":23,"pulls_text":"23"}
+{"slug":"tijsyghp/ksai-1-lite","pulls":2,"pulls_text":"2"}
 {"slug":"tim2nearfield/finance","pulls":713,"pulls_text":"713"}
 {"slug":"tim2nearfield/sports","pulls":113,"pulls_text":"113"}
 {"slug":"timHan/llama3.2korean3B4QKM","pulls":6013,"pulls_text":"6013"}
