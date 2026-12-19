@@ -3963,6 +3963,10 @@
 {"slug":"aiconjured/Qwen3.8-27B-NVFP4-MTP-VERY-HIGH","pulls":368,"pulls_text":"368"}
 {"slug":"aiconjured/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF-Q8-NVFP4","pulls":1944,"pulls_text":"1944"}
 {"slug":"aiconjured/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-Q5_NVFP4","pulls":2383,"pulls_text":"2383"}
+{"slug":"aiconjured/Qwen4-35b-HauhauCS-Balanced-NVFP4","pulls":17,"pulls_text":"17"}
+{"slug":"aiconjured/Qwen4-35b-HauhauCS-Balanced-NVFP4-text","pulls":15,"pulls_text":"15"}
+{"slug":"aiconjured/Qwen4-35b-Q8-NVFP4","pulls":14,"pulls_text":"14"}
+{"slug":"aiconjured/Qwen4-35b-Q8-NVFP4-text","pulls":14,"pulls_text":"14"}
 {"slug":"aiconjured/embeddinggemma-300M-NVFP4-Q8-GGUF","pulls":56,"pulls_text":"56"}
 {"slug":"aiconjured/qwen3.8-flash-next-gsq-rco-gguf-mtp","pulls":409,"pulls_text":"409"}
 {"slug":"aiden_lu/minicpm-v2.6","pulls":33800,"pulls_text":"33.8K"}
@@ -4140,6 +4144,7 @@
 {"slug":"alexandrkhmara/ornith-1m-chat","pulls":63,"pulls_text":"63"}
 {"slug":"alexcarll/bandmates","pulls":28,"pulls_text":"28"}
 {"slug":"alexisstella/socom-reviewer-grader-qwen3","pulls":30,"pulls_text":"30"}
+{"slug":"alexmirandapereira77/SYLPF.AI","pulls":82,"pulls_text":"82"}
 {"slug":"alexmoneo777/deepseek-coder","pulls":42,"pulls_text":"42"}
 {"slug":"alexmoneo777/glm-4.7-flash","pulls":86,"pulls_text":"86"}
 {"slug":"alexmoneo777/qwen3","pulls":161,"pulls_text":"161"}
@@ -4320,6 +4325,7 @@
 {"slug":"ambitionmagician/drbrentallenjensen-detective","pulls":23,"pulls_text":"23"}
 {"slug":"ambitionmagician/drbrentallenjensen-federal-conduct-expert","pulls":28,"pulls_text":"28"}
 {"slug":"ambitionmagician/drbrentallenjensen-fishing","pulls":26,"pulls_text":"26"}
+{"slug":"ambitionmagician/drbrentallenjensen-geosteering","pulls":0,"pulls_text":"0"}
 {"slug":"ambitionmagician/drbrentallenjensen-homesteading","pulls":131,"pulls_text":"131"}
 {"slug":"ambitionmagician/drbrentallenjensen-hr-expert","pulls":27,"pulls_text":"27"}
 {"slug":"ambitionmagician/drbrentallenjensen-hunting","pulls":26,"pulls_text":"26"}
@@ -4328,8 +4334,10 @@
 {"slug":"ambitionmagician/drbrentallenjensen-leather","pulls":155,"pulls_text":"155"}
 {"slug":"ambitionmagician/drbrentallenjensen-machineshop","pulls":153,"pulls_text":"153"}
 {"slug":"ambitionmagician/drbrentallenjensen-metalwork","pulls":174,"pulls_text":"174"}
+{"slug":"ambitionmagician/drbrentallenjensen-mud-loggers-eye","pulls":2,"pulls_text":"2"}
 {"slug":"ambitionmagician/drbrentallenjensen-old-recipes","pulls":895,"pulls_text":"895"}
 {"slug":"ambitionmagician/drbrentallenjensen-perfumery","pulls":61,"pulls_text":"61"}
+{"slug":"ambitionmagician/drbrentallenjensen-petroleum-engineering","pulls":13,"pulls_text":"13"}
 {"slug":"ambitionmagician/drbrentallenjensen-sedimentary-stratigraphy","pulls":32,"pulls_text":"32"}
 {"slug":"ambitionmagician/drbrentallenjensen-sedimentology","pulls":28,"pulls_text":"28"}
 {"slug":"ambitionmagician/drbrentallenjensen-sedimentology-pro","pulls":27,"pulls_text":"27"}
@@ -4346,6 +4354,7 @@
 {"slug":"amersacirovic/openamer-max-pro","pulls":37,"pulls_text":"37"}
 {"slug":"amersacirovic/openamer-max-tab","pulls":39,"pulls_text":"39"}
 {"slug":"amersacirovic/openamer-max-ultra","pulls":32,"pulls_text":"32"}
+{"slug":"amersacirovic/openamer-max-ultra-e2","pulls":14,"pulls_text":"14"}
 {"slug":"amersacirovic/openamer-max-vl-8b","pulls":30,"pulls_text":"30"}
 {"slug":"amersacirovic/openamer-max-watch","pulls":37,"pulls_text":"37"}
 {"slug":"amigo/llama3.2korean","pulls":132,"pulls_text":"132"}
@@ -4694,6 +4703,7 @@
 {"slug":"armankhclash/Arman","pulls":21,"pulls_text":"21"}
 {"slug":"aroonv/dolphin31","pulls":948,"pulls_text":"948"}
 {"slug":"arosybb/deepseek-r1-medical","pulls":30,"pulls_text":"30"}
+{"slug":"aroun_mcf/jessmyia","pulls":12,"pulls_text":"12"}
 {"slug":"aroxima/eeve-korean_instruct-10.8b-expo","pulls":383,"pulls_text":"383"}
 {"slug":"aroxima/gte-qwen2-1.5b-instruct","pulls":4580,"pulls_text":"4580"}
 {"slug":"aroxima/multilingual-e5-large-instruct","pulls":352,"pulls_text":"352"}
@@ -5626,6 +5636,7 @@
 {"slug":"cagataycali/neuron","pulls":26,"pulls_text":"26"}
 {"slug":"cageyv/typhoon-7b","pulls":230,"pulls_text":"230"}
 {"slug":"caicongyang/Qwen2.5-1.5B-Instruct-web3","pulls":42,"pulls_text":"42"}
+{"slug":"caiofb47/silverbrook-npc","pulls":16,"pulls_text":"16"}
 {"slug":"caiomaxux/caiomax","pulls":25,"pulls_text":"25"}
 {"slug":"cajina/gemma4","pulls":55,"pulls_text":"55"}
 {"slug":"cajina/gemma4_e2b-q2_k_xl","pulls":823,"pulls_text":"823"}
@@ -6234,6 +6245,7 @@
 {"slug":"crisp-im/Qwen3-4B-UD-Q4_K_XL","pulls":66,"pulls_text":"66"}
 {"slug":"crosery/GalTransl-7B-v2.6","pulls":1242,"pulls_text":"1242"}
 {"slug":"crosery/sakura-14b-qwen2.5-v1.0-q6k","pulls":4425,"pulls_text":"4425"}
+{"slug":"crown/SmolSwarm9BMixed","pulls":126,"pulls_text":"126"}
 {"slug":"crown/artificium","pulls":17100,"pulls_text":"17.1K"}
 {"slug":"crown/craigslist","pulls":26,"pulls_text":"26"}
 {"slug":"crown/craigsprompter","pulls":24,"pulls_text":"24"}
@@ -6926,6 +6938,7 @@
 {"slug":"dntengcivil/dnt","pulls":18,"pulls_text":"18"}
 {"slug":"dobin/K-exaone","pulls":156,"pulls_text":"156"}
 {"slug":"dobro/lama","pulls":21,"pulls_text":"21"}
+{"slug":"dochoigianguyen185/X","pulls":10,"pulls_text":"10"}
 {"slug":"dochoigianguyen185/bao","pulls":21,"pulls_text":"21"}
 {"slug":"dodo_rubics_cube/dodoai","pulls":32,"pulls_text":"32"}
 {"slug":"dodo_rubics_cube/dodocoder","pulls":109,"pulls_text":"109"}
@@ -6975,6 +6988,7 @@
 {"slug":"dong7chen/test-push","pulls":21,"pulls_text":"21"}
 {"slug":"dong7chen/upload-bench","pulls":20,"pulls_text":"20"}
 {"slug":"dong7chen/upload-speed-test","pulls":18,"pulls_text":"18"}
+{"slug":"dongdong27676/wku-chatbot","pulls":15,"pulls_text":"15"}
 {"slug":"dongheechoi/meerkat","pulls":31,"pulls_text":"31"}
 {"slug":"donghun060103/wku-chatbot","pulls":22,"pulls_text":"22"}
 {"slug":"dongjinleekr/qwen3-cleaner","pulls":21,"pulls_text":"21"}
@@ -7147,6 +7161,7 @@
 {"slug":"eas/openchat","pulls":119,"pulls_text":"119"}
 {"slug":"eas/openhermes-2.5-neural-chat-v3-3-slerp","pulls":402,"pulls_text":"402"}
 {"slug":"eas/wizardlm-uncensored","pulls":1110,"pulls_text":"1110"}
+{"slug":"easeeasy/testModel","pulls":10,"pulls_text":"10"}
 {"slug":"eavandijk83/gemma-4-E4B-it-Uncensored-MAX.mmproj-f32","pulls":970,"pulls_text":"970"}
 {"slug":"ebatthande/handeqwen","pulls":26,"pulls_text":"26"}
 {"slug":"ebbotrobot/dolphin3","pulls":44,"pulls_text":"44"}
@@ -8524,6 +8539,7 @@
 {"slug":"gubir34/minellm-1","pulls":26,"pulls_text":"26"}
 {"slug":"gubir34/minellm-2","pulls":7,"pulls_text":"7"}
 {"slug":"gubir34/minellm-3","pulls":6,"pulls_text":"6"}
+{"slug":"gubir34/minellm-3o","pulls":11,"pulls_text":"11"}
 {"slug":"gudzenkoi/kimi-k2","pulls":160,"pulls_text":"160"}
 {"slug":"gugaboy210/golub","pulls":19,"pulls_text":"19"}
 {"slug":"guifrewarrior/GuifreAI","pulls":21,"pulls_text":"21"}
@@ -10361,6 +10377,7 @@
 {"slug":"jonprompter/Rechly-DE-3B","pulls":122,"pulls_text":"122"}
 {"slug":"jonprompter/lagerpilot-qwen","pulls":31,"pulls_text":"31"}
 {"slug":"jonprompter/lokalsoc-de","pulls":54,"pulls_text":"54"}
+{"slug":"jonprompter/rechly-v6-2b","pulls":19,"pulls_text":"19"}
 {"slug":"joonakallinenlab/pokedex","pulls":51,"pulls_text":"51"}
 {"slug":"joonoh/HyperCLOVAX-SEED-Text-Instruct-1.5B","pulls":981,"pulls_text":"981"}
 {"slug":"jordanwarren529/starfire","pulls":159,"pulls_text":"159"}
@@ -11335,6 +11352,7 @@
 {"slug":"lexusoss/lexus","pulls":40,"pulls_text":"40"}
 {"slug":"lfm2","pulls":1200000,"pulls_text":"1.2M"}
 {"slug":"lfm2.5-thinking","pulls":1300000,"pulls_text":"1.3M"}
+{"slug":"lgdmango7305/wku-chatbot","pulls":14,"pulls_text":"14"}
 {"slug":"lgkt/llama3-chinese-alpaca","pulls":1963,"pulls_text":"1963"}
 {"slug":"lgkt/llama3-chinese-llamafamily","pulls":297,"pulls_text":"297"}
 {"slug":"lgkt/llama3-chinese-unichat","pulls":4096,"pulls_text":"4096"}
@@ -11527,6 +11545,7 @@
 {"slug":"library/molmoweb2","pulls":2395,"pulls_text":"2395"}
 {"slug":"library/moondream","pulls":2400000,"pulls_text":"2.4M"}
 {"slug":"library/muse-glimmer","pulls":534500,"pulls_text":"534.5K"}
+{"slug":"library/muse-glimmer-1.5","pulls":1599,"pulls_text":"1599"}
 {"slug":"library/muse-spark-open","pulls":38000,"pulls_text":"38K"}
 {"slug":"library/mxbai-embed-large","pulls":18200000,"pulls_text":"18.2M"}
 {"slug":"library/nemotron","pulls":672100,"pulls_text":"672.1K"}
@@ -12109,6 +12128,7 @@
 {"slug":"mangomagic/mangomagic-7.1","pulls":93,"pulls_text":"93"}
 {"slug":"mangpor45/my_minimax","pulls":65,"pulls_text":"65"}
 {"slug":"mani12maran05/llama3.1","pulls":28,"pulls_text":"28"}
+{"slug":"manishmodi1995/ai","pulls":0,"pulls_text":"0"}
 {"slug":"mannenspannen/VT","pulls":18,"pulls_text":"18"}
 {"slug":"mannix/Bonsai-2-27B","pulls":2618,"pulls_text":"2618"}
 {"slug":"mannix/Bonsai-2-27B-CRACK","pulls":1731,"pulls_text":"1731"}
@@ -12176,6 +12196,7 @@
 {"slug":"mannix/qwen2.5-coder","pulls":3401,"pulls_text":"3401"}
 {"slug":"mannix/qwen3.6-27b-a3b-coder","pulls":5944,"pulls_text":"5944"}
 {"slug":"mannix/qwen3.6-27b-a3b-coderx","pulls":3325,"pulls_text":"3325"}
+{"slug":"mannix/qwen4-27b-a3b-coder","pulls":243,"pulls_text":"243"}
 {"slug":"mannix/qwq-32b","pulls":1242,"pulls_text":"1242"}
 {"slug":"mannix/qwq-32b-abilterated","pulls":2567,"pulls_text":"2567"}
 {"slug":"mannix/replete-adapted-llama3-8b","pulls":629,"pulls_text":"629"}
@@ -14116,6 +14137,7 @@
 {"slug":"pdevine/llama2","pulls":103,"pulls_text":"103"}
 {"slug":"pdevine/llama3-adapter","pulls":57,"pulls_text":"57"}
 {"slug":"pdevine/mistral-medium-3.5","pulls":89,"pulls_text":"89"}
+{"slug":"pdevine/muse-glimmer-1.5","pulls":111,"pulls_text":"111"}
 {"slug":"pdevine/nemotron-3.5-decision","pulls":760,"pulls_text":"760"}
 {"slug":"pdevine/north-mini-code-1.0","pulls":188,"pulls_text":"188"}
 {"slug":"pdevine/paligemma","pulls":546,"pulls_text":"546"}
@@ -14506,6 +14528,7 @@
 {"slug":"qcwind/qwen3-8b-instruct-Q4-K-M","pulls":2200000,"pulls_text":"2.2M"}
 {"slug":"qcwind/qwen3-vl-4B-Q4-K-M","pulls":959,"pulls_text":"959"}
 {"slug":"qcwind/qwen3-vl-8B-Q4_K_M","pulls":1658,"pulls_text":"1658"}
+{"slug":"qendrimpro/opti","pulls":17,"pulls_text":"17"}
 {"slug":"qenex-ai/qenex-embed-science","pulls":94,"pulls_text":"94"}
 {"slug":"qianfeng/gemma-test-1","pulls":45,"pulls_text":"45"}
 {"slug":"qiangge8707/qwen3","pulls":28,"pulls_text":"28"}
@@ -15182,6 +15205,7 @@
 {"slug":"rjmalagon/virtuoso-small","pulls":68,"pulls_text":"68"}
 {"slug":"rjmalagon/virtuoso-v2","pulls":110,"pulls_text":"110"}
 {"slug":"rjmalagon/zeta","pulls":128,"pulls_text":"128"}
+{"slug":"rjsgh030415/wku-run-06","pulls":15,"pulls_text":"15"}
 {"slug":"rkstgr/typer-1.5b-instruct","pulls":554,"pulls_text":"554"}
 {"slug":"rl/hermes-2-pro-llama-3-8b-q6_k","pulls":210,"pulls_text":"210"}
 {"slug":"rl/wizardlm2","pulls":32,"pulls_text":"32"}
@@ -15561,6 +15585,7 @@
 {"slug":"sahakkhachatryan565/megamax-1.2-vision","pulls":32,"pulls_text":"32"}
 {"slug":"sahakkhachatryan565/megamax-1.4-pro","pulls":28,"pulls_text":"28"}
 {"slug":"sahakkhachatryan565/megamax-1.4-pro-vision","pulls":30,"pulls_text":"30"}
+{"slug":"sahakkhachatryan565/megamax-1.5","pulls":16,"pulls_text":"16"}
 {"slug":"saharaku91/hauhau-fast","pulls":22,"pulls_text":"22"}
 {"slug":"sahilvermahr16/JsonLLM","pulls":25,"pulls_text":"25"}
 {"slug":"saicharan1010/SmolLM2-FT-legal-india","pulls":149,"pulls_text":"149"}
@@ -16155,6 +16180,7 @@
 {"slug":"skad00sh/signal-classifier","pulls":96,"pulls_text":"96"}
 {"slug":"skaeb/temp","pulls":26,"pulls_text":"26"}
 {"slug":"skamachochi/qwen-email-ft","pulls":26,"pulls_text":"26"}
+{"slug":"skdud1173/wku-chatbot","pulls":24,"pulls_text":"24"}
 {"slug":"skelterh72/openclaw","pulls":48,"pulls_text":"48"}
 {"slug":"skerpeliti/ktok","pulls":920,"pulls_text":"920"}
 {"slug":"skhatri/h2o-danube2-1.8b-chat","pulls":62,"pulls_text":"62"}
@@ -16465,6 +16491,7 @@
 {"slug":"sparksammy/samantha-combo-coder-2","pulls":32,"pulls_text":"32"}
 {"slug":"sparksammy/samantha-combo-coder-3","pulls":59,"pulls_text":"59"}
 {"slug":"sparksammy/samantha-desktop-use","pulls":15,"pulls_text":"15"}
+{"slug":"sparksammy/samantha-desktop-use-v2","pulls":26,"pulls_text":"26"}
 {"slug":"sparksammy/samantha-dsr1-v2","pulls":52,"pulls_text":"52"}
 {"slug":"sparksammy/samantha-eggplant","pulls":146,"pulls_text":"146"}
 {"slug":"sparksammy/samantha-ministral3","pulls":131,"pulls_text":"131"}
@@ -17490,10 +17517,12 @@
 {"slug":"ttempvnn/DavidAU-OpenAI-20B-NEO-CODEPlus-Uncensored-IQ4_NL","pulls":89,"pulls_text":"89"}
 {"slug":"ttempvnn/DavidAU-OpenAI-20B-NEO-Uncensored2-IQ4_NL","pulls":163,"pulls_text":"163"}
 {"slug":"ttempvnn/DavidAU-gemma-4-31B-it-Mystery-Fine-Tune-HERETIC-UNCENSORED-Thinking-Q4-K-M","pulls":164,"pulls_text":"164"}
+{"slug":"ttempvnn/DavidAU-gemma-4-31B-it-Mystery-Fine-Tune-HERETIC-UNCENSORED-Thinking-i1-Q4-K-M","pulls":16,"pulls_text":"16"}
 {"slug":"ttempvnn/DavidAU-gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking-Q4-K-M","pulls":278,"pulls_text":"278"}
 {"slug":"ttempvnn/DeepSeek-R1-Distill-Qwen-32B-abliterated-Q4-K-M","pulls":588,"pulls_text":"588"}
 {"slug":"ttempvnn/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Q4-K-M","pulls":893,"pulls_text":"893"}
 {"slug":"ttempvnn/Gryphe-Gemma-4-31B-StyleTune-Q4-K-M","pulls":30,"pulls_text":"30"}
+{"slug":"ttempvnn/Gryphe-Gemma-4-31B-StyleTune-i1-Q4-K-M","pulls":18,"pulls_text":"18"}
 {"slug":"ttempvnn/HauhauCS-Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Q4-K-M","pulls":1619,"pulls_text":"1619"}
 {"slug":"ttempvnn/HauhauCS-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4-K-M","pulls":2100,"pulls_text":"2100"}
 {"slug":"ttempvnn/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-Q4-K-M","pulls":255,"pulls_text":"255"}
@@ -17504,18 +17533,22 @@
 {"slug":"ttempvnn/Huihui-gemma-4-31B-it-qat-q4_0-unquantized-abliterated-Q4-K-M","pulls":198,"pulls_text":"198"}
 {"slug":"ttempvnn/Igorls-gemma-4-12B-it-heretic-GGUF-Q8-0","pulls":243,"pulls_text":"243"}
 {"slug":"ttempvnn/JonathanColetti-Qwen3.8-27B-Uncensored-Q4-K-M","pulls":471,"pulls_text":"471"}
+{"slug":"ttempvnn/Luminescent-Kitchoon-31B-i1-Q4-K-M","pulls":13,"pulls_text":"13"}
 {"slug":"ttempvnn/Nimbz-Gemma-4-Gembrain-X-Core-31B-i1-Q4-K-M","pulls":34,"pulls_text":"34"}
 {"slug":"ttempvnn/OS-Software-Gemma-4-12B-it-qat-q4_0-unquantized-uncensored-heretic-v3.Q4_K_M","pulls":229,"pulls_text":"229"}
 {"slug":"ttempvnn/OS-Software-Gemma-4-26B-A4B-it-qat-q4-0-uncensored-heretic-v2-i1-Q4-K-M","pulls":61,"pulls_text":"61"}
 {"slug":"ttempvnn/OS-Software-gemma-4-12B-it-qat-q4_0-uncensored-heretic-v3-Q4_0","pulls":143,"pulls_text":"143"}
 {"slug":"ttempvnn/OS-Software-gemma-4-26B-A4B-it-qat-q4_0-uncensored-heretic-v2-Q4-0","pulls":681,"pulls_text":"681"}
+{"slug":"ttempvnn/OS-Software-gemma-4-26B-A4B-it-qat-uncensored-heretic-v2-i1-Q4-K-M","pulls":85,"pulls_text":"85"}
 {"slug":"ttempvnn/OS-Software-gemma-4-31B-it-qat-q4-0-uncensored-heretic-Q4-0","pulls":372,"pulls_text":"372"}
+{"slug":"ttempvnn/OS-Software-gemma-4-31B-it-qat-q4_0-uncensored-heretic-Q4-0","pulls":18,"pulls_text":"18"}
 {"slug":"ttempvnn/Puwaer-Qwen3-Next-80B-A3B-Thinking-SFT-Uncensored-Q4-K-M","pulls":111,"pulls_text":"111"}
 {"slug":"ttempvnn/Qwen3-Embedding-4B-Q4-K-M","pulls":178,"pulls_text":"178"}
 {"slug":"ttempvnn/Qwen3-Embedding-8B-Q4-K-M","pulls":149,"pulls_text":"149"}
 {"slug":"ttempvnn/SeaLLMs-v3-7B-Chat-Uncensored-Q4-K-M","pulls":103,"pulls_text":"103"}
 {"slug":"ttempvnn/SubMaroon-Kitchoon-31B-i1-Q4-K-M","pulls":30,"pulls_text":"30"}
 {"slug":"ttempvnn/SubMaroon-Kitchoon-Final-26B-A4B-i1-Q4-K-M","pulls":38,"pulls_text":"38"}
+{"slug":"ttempvnn/SubMaroon-Kitchoon-Final-26B-A4B-i1-Q5-K-M","pulls":11,"pulls_text":"11"}
 {"slug":"ttempvnn/SubMaroon-jebcarter-Gemma-4-26B-A4B-StyleTune-QK-Heretic-i1-Q5-K-M","pulls":45,"pulls_text":"45"}
 {"slug":"ttempvnn/Synadapt-Qwen3-Next-80B-A3B-Instruct-abliterated-Q4-K-M","pulls":131,"pulls_text":"131"}
 {"slug":"ttempvnn/The-freezer-Muse-Glimmer-30B-Abliterated-Q4-K-M","pulls":112,"pulls_text":"112"}
@@ -17524,6 +17557,7 @@
 {"slug":"ttempvnn/aifeifei798-DarkIdol-Qwen3.8-27B-v1.1-Q4-K-M","pulls":64,"pulls_text":"64"}
 {"slug":"ttempvnn/aifeifei798-Gemma-4-Queen-31B-it-uncensored-heretic-Q4-K-M","pulls":563,"pulls_text":"563"}
 {"slug":"ttempvnn/aifeifei798-gemma-4-31B-Queen-it-qat-q4_0-unquantized-Q4-K-M","pulls":49,"pulls_text":"49"}
+{"slug":"ttempvnn/aifeifei798-gemma-4-31B-Queen-it-qat-q4_0-unquantized-i1-Q4-K-M","pulls":14,"pulls_text":"14"}
 {"slug":"ttempvnn/densenet-Gemma-4-31B-StyleTune-heretic-ara.i1-Q4-K-M","pulls":52,"pulls_text":"52"}
 {"slug":"ttempvnn/hiudev-gpt-oss-20B-vietnamese-Q4-K-M","pulls":41,"pulls_text":"41"}
 {"slug":"ttempvnn/llmfan46-gpt-oss-120b-heretic-v2-GGUF","pulls":65,"pulls_text":"65"}
@@ -18861,6 +18895,7 @@
 {"slug":"zf2106/zf_kodebot","pulls":73,"pulls_text":"73"}
 {"slug":"zf2106/zf_ml","pulls":45,"pulls_text":"45"}
 {"slug":"zfujicute/OmniCoder-Qwen3.5-9B-Claude-4.6-Opus-Uncensored-v2-GGUF","pulls":8509,"pulls_text":"8509"}
+{"slug":"zhamm/Deepseek-4.1-Flash","pulls":24,"pulls_text":"24"}
 {"slug":"zhamm/Qwen3.8","pulls":858,"pulls_text":"858"}
 {"slug":"zhamm/qwen3.6","pulls":867,"pulls_text":"867"}
 {"slug":"zhamm/qwopus3.6","pulls":187,"pulls_text":"187"}
@@ -18925,6 +18960,7 @@
 {"slug":"zw66/llama3-chat-8.0bpw","pulls":113,"pulls_text":"113"}
 {"slug":"zw66/llama3-lora8b","pulls":57,"pulls_text":"57"}
 {"slug":"zwfiles/etymolm","pulls":56,"pulls_text":"56"}
+{"slug":"zwfiles/hu-gemma4","pulls":26,"pulls_text":"26"}
 {"slug":"zwfiles/ro-gemma4","pulls":49,"pulls_text":"49"}
 {"slug":"zwfiles/tinychaucer","pulls":112,"pulls_text":"112"}
 {"slug":"zwfiles/tinychaucer-assistant","pulls":183,"pulls_text":"183"}
