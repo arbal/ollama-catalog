@@ -168,6 +168,13 @@ class CatalogFetcher:
             model_data = await self.scraper.fetch_model_detail(slug)
 
             if model_data:
+                if slug in self.scraper.pull_label_missing_slugs:
+                    previous = self.models.get(slug) or {}
+                    if previous.get("pulls", 0) > 0:
+                        model_data["pulls"] = previous["pulls"]
+                        model_data["pulls_text"] = previous.get("pulls_text", str(previous["pulls"]))
+                    elif slug not in self.models:
+                        logger.warning("New model %s has no pull label; using zero placeholder", slug)
                 self.models[slug] = model_data
 
             self.processed_count += 1
