@@ -3,6 +3,29 @@ from unittest.mock import AsyncMock, patch
 import json
 import asyncio
 from ollama_catalog.catalog import CatalogFetcher
+from rich.progress import Progress
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("label,prior,expected", [
+    (False, 1234, 1234), (True, 1234, 0), (False, None, 0),
+])
+async def test_missing_pull_label_preserves_prior_count(catalog_output_paths, label, prior, expected, caplog):
+    with patch_catalog_output_paths(catalog_output_paths):
+        fetcher = CatalogFetcher()
+        if prior is not None:
+            fetcher.models["model"] = {"slug": "model", "pulls": prior, "pulls_text": "1.2K"}
+        page = "<span>0 Downloads</span>" if label else "<span>No counter</span>"
+        result = fetcher.scraper.parse_model_detail("model", page, "")
+        fetcher.scraper.fetch_model_detail = AsyncMock(return_value=result)
+        fetcher.total_count = 1
+        with Progress(disable=True) as progress:
+            await fetcher._fetch_and_process("model", progress, progress.add_task("fetch", total=1))
+        assert fetcher.models["model"]["pulls"] == expected
+        if not label and prior:
+            assert fetcher.models["model"]["pulls_text"] == "1.2K"
+        if not label and prior is None:
+            assert "zero placeholder" in caplog.text
+        await fetcher.client.aclose()
 
 @pytest.fixture
 def catalog_output_paths(tmp_path):
