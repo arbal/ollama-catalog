@@ -6,10 +6,11 @@ build-backend = "hatchling.build"
 name = "ollama-catalog"
 version = "0.1.0"
 description = "Ollama community model catalog scraper"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 dependencies = [
     "httpx[http2]",
     "beautifulsoup4",
+    "soupsieve>=4.0",
     "lxml",
     "tenacity",
     "rich",
