@@ -2367,6 +2367,7 @@
 {"slug":"MlovdalPDS/BasicAi1","pulls":40,"pulls_text":"40"}
 {"slug":"Mm77shallm/meshal","pulls":83,"pulls_text":"83"}
 {"slug":"MobiusDevelopment/Bonsai-27B-Q1_0-gguf","pulls":3252,"pulls_text":"3252"}
+{"slug":"MobiusDevelopment/Dory2.0-4B-Uncensored","pulls":31,"pulls_text":"31"}
 {"slug":"MobiusDevelopment/Gemma4-12B-Uncensored-A8F4-256K","pulls":939,"pulls_text":"939"}
 {"slug":"MobiusDevelopment/Gemma4-E2B-Uncensored-A8F4-128K","pulls":585,"pulls_text":"585"}
 {"slug":"MobiusDevelopment/Gemma4-E4B-Uncensored-A8F4-128K","pulls":745,"pulls_text":"745"}
@@ -3159,6 +3160,8 @@
 {"slug":"Somnium/TLite","pulls":110,"pulls_text":"110"}
 {"slug":"Song22221/Ds1.5B-1.8B","pulls":34,"pulls_text":"34"}
 {"slug":"SonlineLLC/nadiaOne","pulls":43,"pulls_text":"43"}
+{"slug":"SonoALE/onlyno-135m","pulls":8,"pulls_text":"8"}
+{"slug":"SonoALE/useless-overthinker-135m","pulls":18,"pulls_text":"18"}
 {"slug":"SonofGod/Apex","pulls":148,"pulls_text":"148"}
 {"slug":"Sophia_AI_Companion/SophiaV1.2","pulls":113500,"pulls_text":"113.5K"}
 {"slug":"Sorbux/ollama","pulls":31,"pulls_text":"31"}
@@ -3312,6 +3315,7 @@
 {"slug":"Thox-ai/thoxos-kernel-0.8b","pulls":141,"pulls_text":"141"}
 {"slug":"Thox-ai/thoxos-kernel-27b","pulls":154,"pulls_text":"154"}
 {"slug":"Thox-ai/thoxos-kernel-4b","pulls":141,"pulls_text":"141"}
+{"slug":"Thox-ai/thoxpico","pulls":9,"pulls_text":"9"}
 {"slug":"Thox-ai/thoxqwen-field","pulls":213,"pulls_text":"213"}
 {"slug":"Thox-ai/thoxqwen-field-mobile","pulls":184,"pulls_text":"184"}
 {"slug":"TiagoG/airecipe","pulls":33,"pulls_text":"33"}
@@ -4434,6 +4438,7 @@
 {"slug":"ambitionmagician/drbrentallenjensen-soap-and-candles","pulls":39,"pulls_text":"39"}
 {"slug":"ambitionmagician/drbrentallenjensen-solar-pv-technician","pulls":6,"pulls_text":"6"}
 {"slug":"ambitionmagician/drbrentallenjensen-structural-geology","pulls":8,"pulls_text":"8"}
+{"slug":"ambitionmagician/drbrentallenjensen-study-skills","pulls":5,"pulls_text":"5"}
 {"slug":"ambitionmagician/drbrentallenjensen-surgery-education","pulls":5,"pulls_text":"5"}
 {"slug":"ambitionmagician/drbrentallenjensen-verified-math","pulls":5,"pulls_text":"5"}
 {"slug":"ambitionmagician/drbrentallenjensen-virology","pulls":8,"pulls_text":"8"}
@@ -5578,6 +5583,7 @@
 {"slug":"bradbeecham/cole-code-v3-f16","pulls":39,"pulls_text":"39"}
 {"slug":"bradley/nlp_prof","pulls":38,"pulls_text":"38"}
 {"slug":"braia-startup/braia","pulls":279,"pulls_text":"279"}
+{"slug":"brainblox/q404-spark","pulls":3,"pulls_text":"3"}
 {"slug":"brainworkup/luria-gemma4","pulls":162,"pulls_text":"162"}
 {"slug":"brainworkup/luria-glm-5-cloud","pulls":531,"pulls_text":"531"}
 {"slug":"brainworkup/luria-qwen3.6","pulls":61,"pulls_text":"61"}
@@ -5625,6 +5631,8 @@
 {"slug":"brnpistone/Qwen-3.8-27B-AgentCoder-Q5-K-M","pulls":430,"pulls_text":"430"}
 {"slug":"brnpistone/Qwen3-4B-AgentCoder-q6-k","pulls":2097,"pulls_text":"2097"}
 {"slug":"brnpistone/Qwen3.5-4B-AgentCoder-q6-k","pulls":1486,"pulls_text":"1486"}
+{"slug":"brnpistone/muse-glimmer-1.5-30b-agentcoder-mlx-q4","pulls":5,"pulls_text":"5"}
+{"slug":"brnpistone/muse-glimmer-1.5-30b-agentcoder-q4-k-m","pulls":5,"pulls_text":"5"}
 {"slug":"broe/model","pulls":36,"pulls_text":"36"}
 {"slug":"brojo/deepthinkv1uncensored","pulls":326,"pulls_text":"326"}
 {"slug":"bronco-ai/deevie","pulls":35,"pulls_text":"35"}
@@ -5650,6 +5658,16 @@
 {"slug":"brxce/llama3-issue-labels","pulls":44,"pulls_text":"44"}
 {"slug":"brxce/monadgpt","pulls":360,"pulls_text":"360"}
 {"slug":"brxce/stable-diffusion-prompt-generator","pulls":39600,"pulls_text":"39.6K"}
+{"slug":"bryanchohs/bonsai-2-2b-256k","pulls":5,"pulls_text":"5"}
+{"slug":"bryanchohs/gemma2-2b-8k","pulls":5,"pulls_text":"5"}
+{"slug":"bryanchohs/gemma3-1b-32k","pulls":4,"pulls_text":"4"}
+{"slug":"bryanchohs/gemma4-e2b-it-qat-128k","pulls":9,"pulls_text":"9"}
+{"slug":"bryanchohs/nemotron-3.5-bolt-e2b-128k","pulls":5,"pulls_text":"5"}
+{"slug":"bryanchohs/nemotron-mini-4k","pulls":5,"pulls_text":"5"}
+{"slug":"bryanchohs/qwen2-1.5b-32k","pulls":4,"pulls_text":"4"}
+{"slug":"bryanchohs/qwen2.5-3b-32k","pulls":4,"pulls_text":"4"}
+{"slug":"bryanchohs/qwen2.5-coder-3b-32k","pulls":4,"pulls_text":"4"}
+{"slug":"bryanchohs/qwen3.5-0.8b-256k","pulls":14,"pulls_text":"14"}
 {"slug":"bryceckj/llama32","pulls":33,"pulls_text":"33"}
 {"slug":"bryonahigbee/gemma4-abliterated-DevDocs","pulls":154,"pulls_text":"154"}
 {"slug":"bsahane/DeepSeek-R1-Distill-Llama-8B","pulls":150,"pulls_text":"150"}
@@ -8835,6 +8853,7 @@
 {"slug":"hamdibenali/deepseek-r1","pulls":48,"pulls_text":"48"}
 {"slug":"hamidakach/nomic-embed-text-v1.5-GGUF","pulls":239,"pulls_text":"239"}
 {"slug":"hamimalampersonal/griphook-1.0","pulls":44,"pulls_text":"44"}
+{"slug":"hamitarsln/agent-terminal","pulls":21,"pulls_text":"21"}
 {"slug":"hammad70012/deepseek-cyber","pulls":45,"pulls_text":"45"}
 {"slug":"hammad70012/deepseek-marketing","pulls":41,"pulls_text":"41"}
 {"slug":"hammad70012/deepseek-marketingtechniques","pulls":46,"pulls_text":"46"}
@@ -12304,6 +12323,7 @@
 {"slug":"mainzone/dolphin-2.0-mistral-7b-uncensored","pulls":295,"pulls_text":"295"}
 {"slug":"mainzone/dolphin-2.1-mistral-7b-uncensored","pulls":36600,"pulls_text":"36.6K"}
 {"slug":"majdibilal2004/claude","pulls":78,"pulls_text":"78"}
+{"slug":"majid1234/audit-standards-slm","pulls":3,"pulls_text":"3"}
 {"slug":"majx13/test","pulls":201,"pulls_text":"201"}
 {"slug":"makarand/my-teacher","pulls":36,"pulls_text":"36"}
 {"slug":"makarand/mymodel","pulls":36,"pulls_text":"36"}
@@ -15505,7 +15525,8 @@
 {"slug":"robertomarchesi/codex1","pulls":43,"pulls_text":"43"}
 {"slug":"robilabs/bleenk","pulls":130,"pulls_text":"130"}
 {"slug":"robinasya250/NeuroFlow","pulls":4,"pulls_text":"4"}
-{"slug":"robinasya250/NeuroFlow-Pro","pulls":7,"pulls_text":"7"}
+{"slug":"robinasya250/NeuroFlow-Pro","pulls":4,"pulls_text":"4"}
+{"slug":"robinasya250/neuroflow","pulls":4,"pulls_text":"4"}
 {"slug":"robinji/ITExpert","pulls":33,"pulls_text":"33"}
 {"slug":"robinji/deepseek-r1","pulls":130,"pulls_text":"130"}
 {"slug":"robinji/finance","pulls":120,"pulls_text":"120"}
@@ -15855,6 +15876,7 @@
 {"slug":"saifsprezi/sprezi-llama-8b","pulls":40,"pulls_text":"40"}
 {"slug":"saiftechglobal/SG16-Brain","pulls":6,"pulls_text":"6"}
 {"slug":"saiftechglobal/brain-super","pulls":154,"pulls_text":"154"}
+{"slug":"saiftechglobal/brain-super-smooth","pulls":4,"pulls_text":"4"}
 {"slug":"saiftechglobal/sg16-brain","pulls":163,"pulls_text":"163"}
 {"slug":"saiganesht/robot-llama","pulls":59,"pulls_text":"59"}
 {"slug":"saihantaki/bge-reranker-v2-gemma","pulls":258,"pulls_text":"258"}
@@ -18035,6 +18057,8 @@
 {"slug":"usedtheiname/kivu","pulls":32,"pulls_text":"32"}
 {"slug":"user-v4/joycaption-beta","pulls":4593,"pulls_text":"4593"}
 {"slug":"user36new/goodskarim","pulls":34,"pulls_text":"34"}
+{"slug":"userahmad01/elon-musk-style-4b","pulls":13,"pulls_text":"13"}
+{"slug":"userahmad01/jeff-bezos-style-4b","pulls":8,"pulls_text":"8"}
 {"slug":"userahmad01/message-triage-0.8b","pulls":49,"pulls_text":"49"}
 {"slug":"usmnajalil9988/Llama-3.1-Nemotron","pulls":54,"pulls_text":"54"}
 {"slug":"usmnajalil9988/nemotron-safety-guard-8b","pulls":57,"pulls_text":"57"}
@@ -18278,6 +18302,7 @@
 {"slug":"vitoreafeliciano/Neo","pulls":38,"pulls_text":"38"}
 {"slug":"vitorpereira156/coed","pulls":36,"pulls_text":"36"}
 {"slug":"vivaandineshkanth/vivaancoder","pulls":33,"pulls_text":"33"}
+{"slug":"vivaanhardikshah0205/vivpro-coder","pulls":3,"pulls_text":"3"}
 {"slug":"vivaanhardikshah0205/vivpro-game-developer","pulls":3,"pulls_text":"3"}
 {"slug":"vivek41598/cloud","pulls":32,"pulls_text":"32"}
 {"slug":"vivekkichmiche/jarvis","pulls":33,"pulls_text":"33"}
@@ -18711,6 +18736,7 @@
 {"slug":"xeditai/laiaric-24b","pulls":115,"pulls_text":"115"}
 {"slug":"xeditai/laiaric-open","pulls":559,"pulls_text":"559"}
 {"slug":"xeditai/xeditai-ctx","pulls":75,"pulls_text":"75"}
+{"slug":"xeed001/percival-fury-9b","pulls":15,"pulls_text":"15"}
 {"slug":"xenkrypt/indoornav","pulls":36,"pulls_text":"36"}
 {"slug":"xentnex/dibot-gemma2-rag","pulls":47,"pulls_text":"47"}
 {"slug":"xentnex/qualitera","pulls":37,"pulls_text":"37"}
